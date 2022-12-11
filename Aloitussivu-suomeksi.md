@@ -44,4 +44,5 @@ Luokan metodit ilmenevät seuraavasta taulukosta:
 
 | Metodi | Käyttötarkoitus
 |---|---|
-`sortDictionary` | Lukee oikolukusanaston ja luo siitä aakkostetun listan
+`__init__(self, fileName, encoding='UTF8')` | Olionmuodostin, argumentteina sanakirjatiedoston nimi ja merkistökoodaus, oletus UTF8
+`sortDictionary(self)` | Lukee oikolukusanaston ja luo siitä aakkostetun listan. Voidaan palauttaa tiedostoon `writeBackToDictionaryFile(self, wordList)`-metodin avulla
