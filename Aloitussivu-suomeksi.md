@@ -49,4 +49,9 @@ Luokan metodit ilmenevät seuraavasta taulukosta:
 `dictionaryWODuplicates(self)` | Poistaa kaksoisarvot ja palauttaa alkuperäisen rivimäärän, rivimäärän kaksoisarvojen poistamisen jälkeen sekä listan, joka voidaan kirjoittaa sanakirjatiedostoksi `writeBackToDictionaryFile(self, wordList)`-metodin avulla.
 `writeBackToDictionaryFile(self, wordList)` | Tallentaa listan sanakirjatiedostoksi, laskee todellisen sanamäärän ja  ylikirjoittaa aikaisemman tiedoston. 
 `addSingleWordToUnorderedDictionaryFile(self, wordToAdd)` | Lisää argumenttina annetun sanan sanakirjatiedostoon, mikäli sitä ei ennestään ole tiedostossa. Lukee koko tiedoston, jolloin metodia voi käyttää järjestämättömässä tiedostossa. 
+`scanFromOrderedDictionaryFile(self, wordToFind)` | Hakee sanaa sanakirjatiedostosta, jonka pitää olla aakkosjärjestyksessä. Palauttaa tiedon, onko sana löydetty sekä rivinumeron, jolta sana löytyi tai rivinumeron, jossa sanan olisi pitänyt olla.
+`addWordToDictinaryFileWOCheck(self, wordToAdd, finalize=False)` Lisää sanan sanakirjatiedoston loppuun tarkistamatta onko sana jo ennestään tiedostossa. Jos `finalize`-argumentti on `True` päivittää tiedoston sanalaskurin ja järjestää sanat aakkosjärjestykseen. Metodi ei poista kaksoisarvoja. Voidaan poistaa myöhemmin `dictionaryWODuplicates(self)-metodin avulla ja kirjoittaa takaisin tiedostoon `writeBackToDictionaryFile(self, wordList)`-metodin avulla.
+`addSeveralWordsToDictionaryFile(self, wordList)` | Lisää listan sanoja sanakirjaan, poistaa mahdolliset kaksoisarvot, järjestää sanakirjan aakkosjärjestykseen, päivittää sanalaskurin ja kirjoittaa sanakirjantiedoston. Yksinkertaisin tapa päivittää sanakirjaa.
+
+
 
