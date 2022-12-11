@@ -28,3 +28,4 @@ result = maintainDictionary.addSeveralWordsToDictionaryFile(wordList)
 print(result)
 
 ```
+Esimerkin suorituksen jälkeen konsolille tulostuu: `Added 3 words to the dictionary. 0 were duplicates`.
