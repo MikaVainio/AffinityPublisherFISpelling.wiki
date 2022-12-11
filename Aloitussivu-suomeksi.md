@@ -38,3 +38,10 @@ maintainDictionary.addSeveralWordsToDictionaryFile(['kasettipesä', 'aurauskulma
 Jos luokan metodeja käytetään sovelluskehitysympäristössä, metodien kuvaukset, argumentit ja paluuarvot näkyvät käyttöliittymässä:
 
 ![image](https://user-images.githubusercontent.com/24242044/206910720-58401875-753f-4abc-9ace-72ec8ce267a0.png)
+
+### MaintainDictionary-luokan metodit
+Luokan metodit ilmenevät seuraavasta taulukosta:
+
+| Metodi | Käyttötarkoitus
+|---|---|
+`sortDictionary` | Lukee oikolukusanaston ja luo siitä aakkostetun listan
