@@ -35,6 +35,6 @@ Jos halutaan ainoastaan lisätä sanoja sanakirjaan, se voidaan myös tehdä lyh
 maintainDictionary = MaintainDictionary('fi_FI.dic')
 maintainDictionary.addSeveralWordsToDictionaryFile(['kasettipesä', 'aurauskulma', 'kotiavustaja'])
 ```
-Jos luokan metodeja käytetään sovelluskehitysympäristössä, metodien kuvaukset argumentit ja paluuarvot näkyvät käyttöliitymässä:
+Jos luokan metodeja käytetään sovelluskehitysympäristössä, metodien kuvaukset, argumentit ja paluuarvot näkyvät käyttöliittymässä:
 
 ![image](https://user-images.githubusercontent.com/24242044/206910720-58401875-753f-4abc-9ace-72ec8ce267a0.png)
