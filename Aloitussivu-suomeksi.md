@@ -29,3 +29,12 @@ print(result)
 
 ```
 Esimerkin suorituksen jälkeen konsolille tulostuu: `Added 3 words to the dictionary. 0 were duplicates`.
+
+Jos halutaan ainoastaan lisätä sanoja sanakirjaan, se voidaan myös tehdä lyhyemmin ja ilman ruudulle tulostettavia ilmoituksia:
+```python
+maintainDictionary = MaintainDictionary('fi_FI.dic')
+maintainDictionary.addSeveralWordsToDictionaryFile(['kasettipesä', 'aurauskulma', 'kotiavustaja'])
+```
+Jos luokan metodeja käytetään sovelluskehitysympäristössä, metodien kuvaukset argumentit ja paluuarvot näkyvät käyttöliitymässä:
+
+![image](https://user-images.githubusercontent.com/24242044/206910720-58401875-753f-4abc-9ace-72ec8ce267a0.png)
