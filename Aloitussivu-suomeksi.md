@@ -45,4 +45,5 @@ Luokan metodit ilmenevät seuraavasta taulukosta:
 | Metodi | Käyttötarkoitus
 |---|---|
 `__init__(self, fileName, encoding='UTF8')` | Olionmuodostin, argumentteina sanakirjatiedoston nimi ja merkistökoodaus, oletus UTF8
-`sortDictionary(self)` | Lukee oikolukusanaston ja luo siitä aakkostetun listan. Voidaan palauttaa tiedostoon `writeBackToDictionaryFile(self, wordList)`-metodin avulla
+`sortDictionary(self)` | Lukee oikolukusanaston ja luo siitä aakkostetun listan. Voidaan kirjoittaa takaisin tiedostoon `writeBackToDictionaryFile(self, wordList)`-metodin avulla.
+`dictionaryWODuplicates(self)` | Poistaa kaksoisarvot ja palauttaa alkuperäisen rivimäärän, rivimäärän kaksoisarvojen poistamisen jälkeen sekä listan, joka voidaan kirjoittaa sanakirjatiedostoksi writeBackToDictionaryFile(self, wordList)`-metodin avulla.
