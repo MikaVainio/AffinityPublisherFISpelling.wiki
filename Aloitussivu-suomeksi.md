@@ -11,7 +11,7 @@ hyph_fi_Fi.dic | Tavustussäännöt
 
 `source`-hakemistosta löytyvät directortyMaintainer.exe-sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
 
-## Kosolityökalu
+## Konsolityökalu
 Konsolityökalun avulla voidaan lisätä sanaluetteloita tai yksittäisiä sanoja synonyymisanakirjaan. Työkalun avulla voi myös etsiä sanoja sanastosta, aakkostaa sanaston, poistaa useampaan kertaan sanastossa esiintyvät sanat sekä päivittää sanalaskurin arvon. Sanaston perusylläpitoon on tehty luokka `MaintainDictionary`. Kun Python-konsolista halutaan suorittaa sanaston ylläpitoa, luodaan olio ja käytetään siihen kuuluvia metodeja esim. seuraavasti:
 
 ```python
