@@ -13,8 +13,25 @@ hyph_fi_Fi.dic | Tavustussäännöt
 
 ## Sanakirjatiedostoista
 
-**Affix**-tiedosto sisältää määritykset sanojen muodostamiseksi. Kun käyttäjä kirjoittaa sanastosta puuttuvan sanan, ehdotukset tuotetaan tässä tiedostossa määriteltyjen sääntöjen perusteella. Ehdotuksia luodaan käyttämällä oikulukusanakirjan (`.dic`-tiedosto) sanoja ja `.aff`-tiedostoon määriteltyjä etu- ja jälkiliitteitä. Etuliite (suffix) on määritelty lyhenteellä `SFX` ja jälkiliite (prefix) lyhenteellä `PFX`. Tarkemman kuvauksen tiedostossa käytetyistä merkinnöistä saa esim. [Ubuntun man-sivuilta](https://manpages.ubuntu.com/manpages/bionic/man5/hunspell.5.html). Sanakirjatiedostossa olevan sanan perään voidaan määritellä kirjain tai useampia kirjaimia, jotka kertovat, mitä `aff`-tiedostoon määriteltyjä sääntöjä sanan yhteydessä noudatetaan. 
+**Affix**-tiedosto sisältää määritykset sanojen muodostamiseksi. Kun käyttäjä kirjoittaa sanastosta puuttuvan sanan, ehdotukset tuotetaan tässä tiedostossa määriteltyjen sääntöjen perusteella. Ehdotuksia luodaan käyttämällä oikulukusanakirjan (`.dic`-tiedosto) sanoja ja `.aff`-tiedostoon määriteltyjä etu- ja jälkiliitteitä. Etuliite (suffix) on määritelty lyhenteellä `SFX` ja jälkiliite (prefix) lyhenteellä `PFX`. Tarkemman kuvauksen tiedostossa käytetyistä merkinnöistä saa esim. [Ubuntun man-sivuilta](https://manpages.ubuntu.com/manpages/bionic/man5/hunspell.5.html). Sanakirjatiedostossa olevan sanan perään voidaan määritellä kirjain (`flag`) tai useampia kirjaimia tai näitä edustava numeerinen arvo (`flag vector alias`), jotka kertovat, mitä `aff`-tiedostoon määriteltyjä sääntöjä sanan yhteydessä noudatetaan. 
 
+```
+PFX E Y 2
+PFX E   0     yli         .
+PFX E   0     yli-        i
+
+SFX L Y 9
+SFX L   0     kin         .
+SFX L   0     ko          .
+SFX L   0     kaan        .
+SFX L   0     han         .
+SFX L   0     pa          .
+SFX L   0     kinko       .
+SFX L   0     pahan       .
+SFX L   0     kohan       .
+SFX L   0     kaanko      .
+```
+Edellisessä esimerkissä näkyviä sääntöjä käyttämällä saadaan muodostettua etuliitteiden avulla sanaehdotuksia tyyliin: _johtaja_ -> _ylijohtaja_ , _insinööri_ -> _yli-insinööri_. Viimeisessä sarakkeessa oleva kirjaimen avulla määritellään perussanan ensimmäinen tai viimeinen kirjain, joka ohjaa sanaehdotuksen muodostamista. Vastaavasti saadaan jälkiliitteiden avulla muodostettua sanaehdotuksia esim. seuraavasti: _susi_ -> _susikin_, _susiko_, _susikaan_ jne.
 
 ## Konsolityökalu
 Konsolityökalun avulla voidaan lisätä sanaluetteloita tai yksittäisiä sanoja synonyymisanakirjaan. Työkalu mahdollistaa sanan taivutukseen liittyvien merkintöjen käytön, mutta tähän liittyvät koodit on lisättävä käsin. Taivutussääntöjen määrittelyyn kannattaa käyttää graafisella käyttöliittymällä varustettua työkalua. Konsolityökalun avulla voi myös etsiä sanoja sanastosta, aakkostaa sanaston, poistaa useampaan kertaan sanastossa esiintyvät sanat sekä päivittää sanalaskurin arvon. Sanaston perusylläpitoon on tehty luokka `MaintainDictionary`. Kun Python-konsolista halutaan suorittaa sanaston ylläpitoa, luodaan olio ja käytetään siihen kuuluvia metodeja esim. seuraavasti:
