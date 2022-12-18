@@ -11,8 +11,13 @@ hyph_fi_Fi.dic | Tavustussäännöt
 
 `source`-hakemistosta löytyvät directortyMaintainer.exe-sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
 
+## Sanakirjatiedostoista
+
+**Affix**-tiedosto sisältää määritykset sanojen muodostamiseksi. Kun käyttäjä kirjoittaa sanastosta puuttuvan sanan, ehdotukset tuotetaan tässä tiedostossa määriteltyjen sääntöjen perusteella. Ehdotuksia luodaan käyttämällä oikulukusanakirjan (`.dic`-tiedosto) sanoja ja `.aff`-tiedostoon määriteltyjä etu- ja jälkiliitteitä. Etuliite (suffix) on määritelty lyhenteellä `SFX` ja jälkiliite (prefix) lyhenteellä `PFX`. Tarkemman kuvauksen tiedostossa käytetyistä merkinnöistä saa esim. [Ubuntun man-sivuilta](https://manpages.ubuntu.com/manpages/bionic/man5/hunspell.5.html). Sanakirjatiedostossa olevan sanan perään voidaan määritellä kirjain tai useampia kirjaimia, jotka kertovat, mitä `aff`-tiedostoon määriteltyjä sääntöjä sanan yhteydessä noudatetaan. 
+
+
 ## Konsolityökalu
-Konsolityökalun avulla voidaan lisätä sanaluetteloita tai yksittäisiä sanoja synonyymisanakirjaan. Työkalun avulla voi myös etsiä sanoja sanastosta, aakkostaa sanaston, poistaa useampaan kertaan sanastossa esiintyvät sanat sekä päivittää sanalaskurin arvon. Sanaston perusylläpitoon on tehty luokka `MaintainDictionary`. Kun Python-konsolista halutaan suorittaa sanaston ylläpitoa, luodaan olio ja käytetään siihen kuuluvia metodeja esim. seuraavasti:
+Konsolityökalun avulla voidaan lisätä sanaluetteloita tai yksittäisiä sanoja synonyymisanakirjaan. Työkalu mahdollistaa sanan taivutukseen liittyvien merkintöjen käytön, mutta tähän liittyvät koodit on lisättävä käsin. Taivutussääntöjen määrittelyyn kannattaa käyttää graafisella käyttöliittymällä varustettua työkalua. Konsolityökalun avulla voi myös etsiä sanoja sanastosta, aakkostaa sanaston, poistaa useampaan kertaan sanastossa esiintyvät sanat sekä päivittää sanalaskurin arvon. Sanaston perusylläpitoon on tehty luokka `MaintainDictionary`. Kun Python-konsolista halutaan suorittaa sanaston ylläpitoa, luodaan olio ja käytetään siihen kuuluvia metodeja esim. seuraavasti:
 
 ```python
 # Luodaan olio luokasta MaintainDictionary muokkaamaan samassa hakemistossa olevaa sanakirjaa
