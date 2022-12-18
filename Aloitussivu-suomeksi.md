@@ -44,7 +44,16 @@ osaaja
 osaajaksi
 ```
 Sanakirjaan on merkitty sana _osa_ ja sen perään on sijoitettu lipuiksi `L` ja `N` kirjaimet, joiden perusteella saadaan sanaan liittyvät säännöt. Liput merkitään sanastoon kauttaviivan (`/`) avulla. Kuten yllä olevasta esimerkistä nähdään, vain harvoihin sanoihin on kytketty sananmuodostukseen liittyviä sääntöjä. Esimerkiksi sanaan _osaaja_ olisi voitu liittää samat säännöt kuin sanaan _osaaja_. Näin ei kuitenkaan ole tehty useimpien sanakirjaan lisättyjen sanojen osalta. Affix-tiedostoon ei myöskään ole luotu sääntöä _ksi_-päätteen muodostamiseen, jolloin sana _osaajaksi_ on lisätty erikseen sanakirjaan.
+### Affix-tiedoston säännöt
 
+Suomen kielessä sanan taipuminen määritellään jälkiliitteiden avulla. Seuraavassa esimerkissä on kuvattu, miten säännöt määritellään
+```
+SFX F Y 3
+SFX F   s     kselle     s
+SFX F   de    teen       de
+SFX F   0     an         [^a]a
+```
+Ensimmäinen rivi sisältää sääntölohkon otsakkeen. `SFX` määrittelee, että kyseessä on jälkiliite. `F` on lippu, jolla lohkoon viitataan. `Y` mahdollistaa etuliitteiden käytön samassa yhteydessä. `N` estää sen. `3` on lohkoon kuuluvien sääntöjen lukumäärä. Loput rivit määrittelevät itse säännöt. Ensimmäisessä säännössä (vasemmalta oikealle lukien) poistetaan `s` ja lisätään `kselle` jos sana päättyy `s` kirjaimeen. Esim. _haukotus_ -> _haukotukselle_. Seuraava sääntö poistaa sanan lopusta merkkijonon `de` ja lisää merkkijonen `teen`, mikäli sana päättyy merkkijononoon `de`. Esim. _sade_ -> _sateen_. Viimeisessä säännössä ei poisteta merkkejä `0` lisätään `an`, mikäli viimeinen kirjain on `a`, mutta edeletävä kirjain ei ole luettelossa `[^a]` Negaation merkkinä on `^` ja luettelot muodostetaan käyttäen hakasulkeita. Luettelon elementtien välillä ei käytetä pilkkuja. Usein sesiintyvä luettelo on`[äeiöy]`, jolla kerrotaan että sana loppuu johonkin luettelossa mainittuun kirjaimeen.
 ## Konsolityökalu
 Konsolityökalun avulla voidaan lisätä sanaluetteloita tai yksittäisiä sanoja synonyymisanakirjaan. Työkalu mahdollistaa sanan taivutukseen liittyvien merkintöjen käytön, mutta tähän liittyvät koodit on lisättävä käsin. Taivutussääntöjen määrittelyyn kannattaa käyttää graafisella käyttöliittymällä varustettua työkalua. Konsolityökalun avulla voi myös etsiä sanoja sanastosta, aakkostaa sanaston, poistaa useampaan kertaan sanastossa esiintyvät sanat sekä päivittää sanalaskurin arvon. Sanaston perusylläpitoon on tehty luokka `MaintainDictionary`. Kun Python-konsolista halutaan suorittaa sanaston ylläpitoa, luodaan olio ja käytetään siihen kuuluvia metodeja esim. seuraavasti:
 
