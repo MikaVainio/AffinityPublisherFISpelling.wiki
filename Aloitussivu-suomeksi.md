@@ -9,9 +9,10 @@ hyph_fi_Fi.dic | Tavustussäännöt
 `consoleMaintain.py` | Luokkia sanaston ylläpitoon Python-konsolista käsin
 `dictionaryMainainer.exe` | Graafisella käyttöliittymällä varustettu ylläpitotyökalu
 
-`source`-hakemistosta löytyvät directortyMaintainer.exe-sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
+`source`-hakemistosta löytyvät dictionaryMaintainer.exe-sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
 
 ## Sanakirjatiedostoista
+Hunspell on rakenteellisesti huono ratkaisu suomen kielen sanojen käsittelyyn, mutta Affinity-sovellusten kanssa se on tällä hetkellä ainoa vaihtoehto. Mac-käyttäjät voivat tehdä oikeinkirjoituksen tarkistuksen käyttöjärjestelmän työkaluilla. Tavutusta varten tarvitaan kuitenkin `hyph_fi_FI.dic`-sanakirja myös Applen valmistamiin laitteisiin.
 
 **Affix**-tiedosto sisältää määritykset sanojen muodostamiseksi. Kun käyttäjä kirjoittaa sanastosta puuttuvan sanan, ehdotukset tuotetaan tässä tiedostossa määriteltyjen sääntöjen perusteella. Ehdotuksia luodaan käyttämällä oikolukusanakirjan (`.dic`-tiedosto) sanoja ja `.aff`-tiedostoon määriteltyjä etu- ja jälkiliitteitä. Etuliite (suffix) on määritelty lyhenteellä `SFX` ja jälkiliite (prefix) lyhenteellä `PFX`. Tarkemman kuvauksen tiedostossa käytetyistä merkinnöistä saa esim. [Ubuntun man-sivuilta](https://manpages.ubuntu.com/manpages/bionic/man5/hunspell.5.html) tai mikäli tarvitsee kattavan kuvauksen [https://spylls.readthedocs.io/en/latest/hunspell/data_aff.html](https://spylls.readthedocs.io/en/latest/hunspell/data_aff.html). Sanakirjatiedostossa olevan sanan perään voidaan määritellä kirjain (`flag`) tai useampia kirjaimia tai näitä edustava numeerinen arvo (`flag vector alias`), jotka kertovat, mitä `aff`-tiedostoon määriteltyjä sääntöjä sanan yhteydessä noudatetaan. 
 
