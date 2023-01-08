@@ -29,5 +29,16 @@ Elementtien kokoa muutetaan suuremmaksi positiivisilla arvoilla ja pienennetää
 
 ![image](https://user-images.githubusercontent.com/24242044/211200530-1d8c5f76-24b8-4900-b9ec-43bc31d136fc.png)
 
+## Työkalut
+
+![image](https://user-images.githubusercontent.com/24242044/211200664-37ccc3dc-aa6f-46fc-a0af-6082583efa67.png)
+
+![image](https://user-images.githubusercontent.com/24242044/211200712-23f14a37-4e6f-4cb8-9fd1-a74cf4d7d203.png)
+
+![image](https://user-images.githubusercontent.com/24242044/211200784-639999fd-7d55-45f9-9eea-98b5dabd4330.png)
+
+
+
+
 
 
