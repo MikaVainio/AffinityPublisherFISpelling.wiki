@@ -33,7 +33,7 @@ Elementtien kokoa muutetaan suuremmaksi positiivisilla arvoilla ja pienennetää
 
 ![image](https://user-images.githubusercontent.com/24242044/211200948-00a5c4d8-813a-44af-901a-ac71fdd99172.png)
 
-![image](https://user-images.githubusercontent.com/24242044/211201010-c931a632-53b2-4a59-b2c2-d23f41c8e73b.png)
+![image](https://user-images.githubusercontent.com/24242044/211201136-fc131043-0eee-4f08-baf1-56377c06ae15.png)
 
 ![image](https://user-images.githubusercontent.com/24242044/211201033-0b315236-6ff4-4c7c-8500-17b3566b0bfe.png)
 
