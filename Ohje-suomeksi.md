@@ -4,7 +4,7 @@ Työkalu asennetaan käyttämällä asennusohjelmaa.
 > :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInsaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
 
 # Työkalun käyttäminen
-Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sanat kirjoitetaan Lisättävä sana -kenttään (1) ja ne siirtyvät sanaluetteloon (2) `enter`-näppäimen painalluksella. Sanan voi poistaa painamalla `x`-symbolia kentän oikeassa reunassa. Listaan lisättyjä sanoja voi valita klikkaamalla niitä hiirellä. Kaksoisklikkaaminen poistaa sanan listalta ja siirtää sen muokattavaksi tai poistettavaksi Lisää sana -kenttään. Painikkeet (3) mahdollistavat joko listan kaikkien sanojen tallentamisen sanakirjaan tai valittujen sanojen tallentamisen sanakirjaan. Tallennuksen jälkeen sanat poistetaan listasta. Sanoja voi myös vetää hiirellä Lisättävä sana -kenttään. Valitettavasti Windows-pohjainen Affinity Publisher ei tue sovelluksen ulkopuolella tapahtuvaa vedä ja pudota -toimintoa. Vetäminen onnistuu mm. selaimista käsin. Affinity Publisheria käytettäessä pikanäppäinkomentojen `ctrl` `c` ja `ctrl` `v`
+Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sanat kirjoitetaan Lisättävä sana -kenttään (1) ja ne siirtyvät sanaluetteloon (2) `enter`-näppäimen painalluksella. Sanan voi poistaa painamalla `x`-symbolia kentän oikeassa reunassa. Listaan lisättyjä sanoja voi valita klikkaamalla niitä hiirellä. Kaksoisklikkaaminen poistaa sanan listalta ja siirtää sen muokattavaksi tai poistettavaksi Lisää sana -kenttään. Painikkeet (3) mahdollistavat joko listan kaikkien sanojen tallentamisen sanakirjaan tai valittujen sanojen tallentamisen sanakirjaan. Tallennuksen jälkeen sanat poistetaan listasta. Sanoja voi myös vetää hiirellä Lisättävä sana -kenttään. Valitettavasti Windows-pohjainen Affinity Publisher ei tue sovelluksen ulkopuolella tapahtuvaa vedä ja pudota -toimintoa. Vetäminen onnistuu mm. selaimista käsin. Affinity Publisheria käytettäessä pikanäppäinkomentojen `ctrl` `c` ja `ctrl` `v` avulla sanojen siirtäminen onnistuu riittävän joutuisasti.
 
 ![image](https://user-images.githubusercontent.com/24242044/211197818-ea423093-91b4-47be-a0f5-a1c8351d17f5.png)
 
@@ -17,7 +17,7 @@ Valitse avautuvasta dialogi-ikkunasta sanakirjatiedoston merkistökoodaus (1). J
 
 ![image](https://user-images.githubusercontent.com/24242044/211198282-cf93f89e-aa66-4ebc-8d58-aac9bcac43fc.png)
 
-Asetukset-valikosta voi valita haluamansa teeman avaamalla Teema-alavalikon (1) Vaihtoehtoina on tumma, vaalea tai oletus. Valikosta löytyy Muokkaa-työkalu (2), jonka avulla voi määrittää itse käyttöliittymän  värisävyt. Tekstien ja käyttöliittymäelementtien kokoa voi muuttaa Koko-dialogin avulla.
+Asetukset-valikosta voi valita haluamansa teeman avaamalla Teema-alavalikon (1) Vaihtoehtoina on Tumma-, Vaalea- tai Oletus-teema, jonka värit vastaavat Affinity Publisherin tummaa teemaa. Valikosta löytyy Muokkaa-työkalu (2), jonka avulla voi määrittää itse käyttöliittymän  värisävyt. Tekstien ja käyttöliittymäelementtien kokoa voi muuttaa Koko-dialogin avulla (3).
 
-![image](https://user-images.githubusercontent.com/24242044/211199233-9008a37c-6a67-49db-b6c4-016444d42275.png)
+![image](https://user-images.githubusercontent.com/24242044/211199903-7d16f242-e0d0-47d8-b690-2dcd72f96b92.png)
 
