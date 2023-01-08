@@ -4,6 +4,11 @@ Työkalu asennetaan käyttämällä asennusohjelmaa.
 > :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInsaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
 
 # Työkalun käyttäminen
+Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta. Työkaluun kirjoitetaan sanat joita sanakirjasta ei löydy. Massa työkaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
+
+![image](https://user-images.githubusercontent.com/24242044/211202282-1a9c5777-a668-4387-af71-8365b1fbc071.png)
+
+
 Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sanat kirjoitetaan Lisättävä sana -kenttään (1) ja ne siirtyvät sanaluetteloon (2) `enter`-näppäimen painalluksella. Sanan voi poistaa painamalla `x`-symbolia kentän oikeassa reunassa. Listaan lisättyjä sanoja voi valita klikkaamalla niitä hiirellä. Kaksoisklikkaaminen poistaa sanan listalta ja siirtää sen muokattavaksi tai poistettavaksi Lisää sana -kenttään. Painikkeet (3) mahdollistavat joko listan kaikkien sanojen tallentamisen sanakirjaan tai valittujen sanojen tallentamisen sanakirjaan. Tallennuksen jälkeen sanat poistetaan listasta. Sanoja voi myös vetää hiirellä Lisättävä sana -kenttään. Valitettavasti Windows-pohjainen Affinity Publisher ei tue sovelluksen ulkopuolella tapahtuvaa vedä ja pudota -toimintoa. Vetäminen onnistuu mm. selaimista käsin. Affinity Publisheria käytettäessä pikanäppäinkomentojen `ctrl` `c` ja `ctrl` `v` avulla sanojen siirtäminen onnistuu riittävän joutuisasti.
 
 ![image](https://user-images.githubusercontent.com/24242044/211197818-ea423093-91b4-47be-a0f5-a1c8351d17f5.png)
@@ -29,7 +34,7 @@ Elementtien kokoa muutetaan suuremmaksi positiivisilla arvoilla ja pienennetää
 
 ![image](https://user-images.githubusercontent.com/24242044/211200879-8a994d17-820f-4af7-9011-05cb0f73e21b.png)
 
-## Työkalut
+## Massatyökalut
 
 ![image](https://user-images.githubusercontent.com/24242044/211200948-00a5c4d8-813a-44af-901a-ac71fdd99172.png)
 
