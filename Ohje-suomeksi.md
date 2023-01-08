@@ -27,15 +27,16 @@ Värien muokkaus tapahtuu painamalla Change Theme -ikkunan painikkeita, jotka av
 
 Elementtien kokoa muutetaan suuremmaksi positiivisilla arvoilla ja pienennetään negatiivissa arvoilla yleensä 0 tai 1 ovat sopivia arvoja. Tallenna-painike tallentaa valinnan työkalun asetuksiin.
 
-![image](https://user-images.githubusercontent.com/24242044/211200530-1d8c5f76-24b8-4900-b9ec-43bc31d136fc.png)
+![image](https://user-images.githubusercontent.com/24242044/211200879-8a994d17-820f-4af7-9011-05cb0f73e21b.png)
 
 ## Työkalut
 
-![image](https://user-images.githubusercontent.com/24242044/211200664-37ccc3dc-aa6f-46fc-a0af-6082583efa67.png)
+![image](https://user-images.githubusercontent.com/24242044/211200948-00a5c4d8-813a-44af-901a-ac71fdd99172.png)
 
-![image](https://user-images.githubusercontent.com/24242044/211200712-23f14a37-4e6f-4cb8-9fd1-a74cf4d7d203.png)
+![image](https://user-images.githubusercontent.com/24242044/211201010-c931a632-53b2-4a59-b2c2-d23f41c8e73b.png)
 
-![image](https://user-images.githubusercontent.com/24242044/211200784-639999fd-7d55-45f9-9eea-98b5dabd4330.png)
+![image](https://user-images.githubusercontent.com/24242044/211201033-0b315236-6ff4-4c7c-8500-17b3566b0bfe.png)
+
 
 
 
