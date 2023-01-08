@@ -17,4 +17,7 @@ Valitse avautuvasta dialogi-ikkunasta sanakirjatiedoston merkistökoodaus (1). J
 
 ![image](https://user-images.githubusercontent.com/24242044/211198282-cf93f89e-aa66-4ebc-8d58-aac9bcac43fc.png)
 
-Asetukset-valikosta voi valita tumman, vaalean tai oman teeman. Valikosta löytyy myös oletusteema, jonka värit vastaavat pitkälti Affinity Publisherin käyttämiä värejä.
+Asetukset-valikosta voi valita haluamansa teeman avaamalla Teema-alavalikon (1) Vaihtoehtoina on tumma, vaalea tai oletus. Valikosta löytyy Muokkaa-työkalu (2), jonka avulla voi määrittää itse käyttöliittymän  värisävyt. Tekstien ja käyttöliittymäelementtien kokoa voi muuttaa Koko-dialogin avulla.
+
+![image](https://user-images.githubusercontent.com/24242044/211199233-9008a37c-6a67-49db-b6c4-016444d42275.png)
+
