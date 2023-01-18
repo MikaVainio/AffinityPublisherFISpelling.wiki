@@ -5,7 +5,7 @@ Affinity Publisher käyttää **LibreOffice**-tekstinkäsittelyohjelman **hunspe
 |---|---|
 `fi_FI.aff` | Sanojen muodostumisen yleiset säännöt
 `fi_FI.dic` | Oikeinkirjoitussanasto
-hyph_fi_Fi.dic | Tavustussäännöt
+`hyph_fi_Fi.dic` | Tavustussäännöt
 `dictionaryMainainer.exe` | Graafisella käyttöliittymällä varustettu ylläpitotyökalu
 
 `source`-hakemistosta löytyvät dictionaryMaintainer.exe-sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
