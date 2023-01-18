@@ -38,11 +38,11 @@ Sovelluksen avulla voi poistaa sanojen kaksoiskappaleet sanakirjasta, aakkostaa 
 
 ![image](https://user-images.githubusercontent.com/24242044/211200948-00a5c4d8-813a-44af-901a-ac71fdd99172.png)
 
-Sanakirjan huoltotoiminto näyttää seuraavan ikkunan. Se näyttää sanalaskurin arvon, sanojen määrän sanakirjassa sekä sanojen määrän kaksoisarvojen poistamisen jälkeen. Jos laskurien arvot ovat samoja, sanakirja ei tarvitse huoltoa. Sanojen lisääminen työkalun käyttöliittymästä  käynnistää toiminnon automaattisesti. Huolto on syytä tehdä silloin, kun sanakirjaa on muokattu jollakin toisella työkalulla.
+Sanakirjan huoltotoiminto näyttää seuraavan ikkunan. Se sisältää sanalaskurin arvon, sanojen määrän sanakirjassa sekä sanojen määrän kaksoisarvojen poistamisen jälkeen. Jos laskurien arvot ovat samoja, sanakirja ei tarvitse huoltoa. Sanojen lisääminen työkalun käyttöliittymästä  käynnistää toiminnon automaattisesti. Huolto on syytä tehdä silloin, kun sanakirjaa on muokattu jollakin toisella työkalulla.
 
 ![image](https://user-images.githubusercontent.com/24242044/211201136-fc131043-0eee-4f08-baf1-56377c06ae15.png)
 
-Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle ja määritellään sovellukseen kansio, josta xml-pohjainen sanakirja löytyy, kuvassa latauskansio ja käynnistetään sanojen tuonti. Sovellus päivittää sanakirjan ja poistaa kaksoiskappaleet.
+Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle ja määritellään sovellukseen kansio, josta xml-pohjainen sanakirja löytyy (kuvassa latauskansio) ja käynnistetään sanojen tuonti. Sovellus päivittää sanakirjan ja poistaa kaksoiskappaleet.
 
 ![image](https://user-images.githubusercontent.com/24242044/211201033-0b315236-6ff4-4c7c-8500-17b3566b0bfe.png)
 
