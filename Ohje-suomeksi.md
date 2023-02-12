@@ -14,6 +14,11 @@ Oletuksena työkalu ja sanakirjat asennetaan käyttäjän `AppData\Local\Hunspel
 
 ![image](https://user-images.githubusercontent.com/24242044/218331189-a6c6c291-0422-435a-a95c-5007565e03c6.png)
 
+![image](https://user-images.githubusercontent.com/24242044/218331378-3426702b-932d-4469-b7fd-e8ef7b7a29d4.png)
+
+Oletuksena sovellukselle luodaan käynnistysvalikkoon **Hunspell Dictionary Maintainer**-kansio, johon tulee ohjelman käynnistys- ja poistolinkit:
+
+![image](https://user-images.githubusercontent.com/24242044/218331489-b0c03e9f-f180-42fa-9304-6b1d62510bf8.png)
 
 # Työkalun käyttäminen
 Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta). Työkaluun kirjoitetaan sanat, joita sanakirjasta ei löydy. Massatyökaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
