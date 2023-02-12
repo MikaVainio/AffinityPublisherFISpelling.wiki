@@ -71,6 +71,11 @@ Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle
 
 Sanaston voi ladata osoitteesta https://joukahainen.puimula.org/.
 
+Sovelluksen ohjeen (tämän Wiki-sivun) voi avata selaimeen Ohje-valikosta:
+
+![image](https://user-images.githubusercontent.com/24242044/218332991-7942e9a6-7c4b-4140-bc56-d1baed65c450.png)
+
+
 
 
 
