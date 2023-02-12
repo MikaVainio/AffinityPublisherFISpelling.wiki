@@ -73,9 +73,9 @@ Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle
 Sanaston voi ladata osoitteesta https://joukahainen.puimula.org/.
 
 ## Ohjeet
-Työkalun kenttissä ja painikkeissa on työkaluvihjeet, jotka tulevat näkyviin, kun hiiri pysäytetään hetkeksi käyttöliittymäelementin päälle. 
+Työkalun kentissä ja painikkeissa on työkaluvihjeet, jotka tulevat näkyviin, kun hiiri pysäytetään hetkeksi käyttöliittymäelementin päälle. 
 
-![image](https://user-images.githubusercontent.com/24242044/218334095-467e3235-a59b-4787-a9b7-c4526fb7415a.png)
+![image](https://user-images.githubusercontent.com/24242044/218334341-8b83df29-f152-472a-bda4-747cb7224eca.png)
 
 Dialogi-ikkunoiden oikeassa yläreunassa olevalla painikkeella pääsee ohjeiden lukutilaan. Kursori muuttuu kysymysmerkiksi, mikäli kenttään tai painikkeeseen on laadittu tarkempi ohje. Kysmysmerkkikursorilla klikkaamalla saa näkyviin tarkemman kuvauksen. 
 
