@@ -69,6 +69,8 @@ Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle
 
 ![image](https://user-images.githubusercontent.com/24242044/211201033-0b315236-6ff4-4c7c-8500-17b3566b0bfe.png)
 
+Sanaston voi ladata osoitteesta https://joukahainen.puimula.org/.
+
 
 
 
