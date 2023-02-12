@@ -31,6 +31,7 @@ Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puole
 
 ![image](https://user-images.githubusercontent.com/24242044/211202968-a4d84526-8972-495a-8c2b-b412ff80a4de.png)
 
+## Sanojen lisääminen kirjoitettaessa
 Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sanat kirjoitetaan Lisättävä sana -kenttään (1) ja ne siirtyvät sanaluetteloon (2) `enter`-näppäimen painalluksella. Sanan voi poistaa painamalla `x`-symbolia kentän oikeassa reunassa. Listaan lisättyjä sanoja voi valita klikkaamalla niitä hiirellä. Kaksoisklikkaaminen poistaa sanan listalta ja siirtää sen muokattavaksi tai poistettavaksi Lisää sana -kenttään. Painikkeet (3) mahdollistavat joko listan kaikkien sanojen tallentamisen sanakirjaan tai valittujen sanojen tallentamisen sanakirjaan. Tallennuksen jälkeen sanat poistetaan listasta. Sanoja voi myös vetää hiirellä Lisättävä sana -kenttään. Valitettavasti Windows-pohjainen Affinity Publisher ei tue sovelluksen ulkopuolella tapahtuvaa vedä ja pudota -toimintoa. Vetäminen onnistuu mm. selaimista käsin. Affinity Publisheria käytettäessä pikanäppäinkomentojen `ctrl` `c` ja `ctrl` `v` avulla sanojen siirtäminen onnistuu riittävän joutuisasti.
 
 ![image](https://user-images.githubusercontent.com/24242044/211197818-ea423093-91b4-47be-a0f5-a1c8351d17f5.png)
@@ -71,6 +72,7 @@ Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle
 
 Sanaston voi ladata osoitteesta https://joukahainen.puimula.org/.
 
+## Ohjeet
 Sovelluksen ohjeen (tämän Wiki-sivun) voi avata selaimeen Ohje-valikosta:
 
 ![image](https://user-images.githubusercontent.com/24242044/218332991-7942e9a6-7c4b-4140-bc56-d1baed65c450.png)
