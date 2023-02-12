@@ -3,7 +3,7 @@ Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVain
 
 > :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInsaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
 
-Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemistona käytetään oletushakemista. Asennuksen voi tarvittaessa suorittaa järjestelmänvalvojana, jolloin sovellus voidaan sijoittaa myös järjestelmän suojaamiin hakemistoihin, kuten esim. `Program Files`-kansioon.
+Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemistona käytetään oletushakemistoa. Asennuksen voi tarvittaessa suorittaa järjestelmänvalvojana, jolloin sovellus voidaan sijoittaa myös järjestelmän suojaamiin hakemistoihin, kuten esim. `Program Files`-kansioon.
 
 Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
 
