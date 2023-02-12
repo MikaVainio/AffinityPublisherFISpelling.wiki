@@ -1,7 +1,19 @@
 # Työkalun asentaminen
-Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVainio/AffinityPublisherFISpelling/releases/tag/v.1.0.2).
+Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVainio/AffinityPublisherFISpelling/releases/tag/v.1.0.3).
 
 > :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInsaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
+
+Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Asennusohjelma mahdollistaa myös sanakirjojen asentamisen asennushakemiston `Dictionaries`-alihakemistoon, mistä ne voidaan joko siirtää tai kopioida Affinity Publisherin sanakirjakansioon (ks. [readme-tiedosto](https://github.com/MikaVainio/AffinityPublisherFISpelling/tree/v.1.0.3#installing-files) 
+
+![image](https://user-images.githubusercontent.com/24242044/218330888-5c52aea1-9aff-4b4b-affd-2f015cd765c1.png)
+
+
+**Dictionary Maintainer** on varsinainen sanakirjan päivitysohjelma. **Dictionaries**-valinta asentaa sanakirjat
+
+Oletuksena työkalu ja sanakirjat asennetaan käyttäjän `AppData\Local\Hunspell Dictionary Maintainer`-hakemistoon:
+
+![image](https://user-images.githubusercontent.com/24242044/218331189-a6c6c291-0422-435a-a95c-5007565e03c6.png)
+
 
 # Työkalun käyttäminen
 Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta). Työkaluun kirjoitetaan sanat, joita sanakirjasta ei löydy. Massatyökaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
