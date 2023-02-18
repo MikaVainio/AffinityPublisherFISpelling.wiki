@@ -27,6 +27,11 @@ Oletuksena sovellukselle luodaan käynnistysvalikkoon **Hunspell Dictionary Main
 
 ![image](https://user-images.githubusercontent.com/24242044/219866104-633a3f52-4920-452e-9c05-046f57ffdd11.png)
 
+Sovelluksen asentaminen luo rekisteriin `HKEY_CURRENT_USER\SOFTWARE`-haaraan oman hakemiston ja siihen merkinnät asennuksesta. Jos asennusohjelma käynnistetään uudelleen, se valitsee asennuskielen rekisterissä olevan vanhan asennuskielen mukaisesti.
+
+![image](https://user-images.githubusercontent.com/24242044/219868829-5e758b0f-8b29-4a37-aaef-89f446df31ec.png)
+
+
 # Työkalun käyttäminen
 Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta). Työkaluun kirjoitetaan sanat, joita sanakirjasta ei löydy. Massatyökaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
 
