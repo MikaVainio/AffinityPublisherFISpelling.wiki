@@ -7,24 +7,25 @@ Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemisto
 
 Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
 
-![image](https://user-images.githubusercontent.com/24242044/218332469-9a1e237b-9c78-4002-acc6-f3c8a33dd71a.png)
+![image](https://user-images.githubusercontent.com/24242044/219865725-d4df9180-4f2e-4a7c-86e0-ed4e3c13a143.png)
 
 Asennusohjelma mahdollistaa myös sanakirjojen asentamisen asennushakemiston `Dictionaries`-alihakemistoon, mistä ne voidaan joko siirtää tai kopioida Affinity Publisherin sanakirjakansioon (ks. [readme-tiedosto](https://github.com/MikaVainio/AffinityPublisherFISpelling/tree/v.1.0.3#installing-files))
 
-![image](https://user-images.githubusercontent.com/24242044/218330888-5c52aea1-9aff-4b4b-affd-2f015cd765c1.png)
+![image](https://user-images.githubusercontent.com/24242044/219865749-93968715-0dee-44f8-8a52-8e134e6c41f7.png)
 
 
 **Dictionary Maintainer** on varsinainen sanakirjan päivitysohjelma. **Dictionaries**-valinta asentaa sanakirjat
 
 Oletuksena työkalu ja sanakirjat asennetaan käyttäjän `AppData\Local\Hunspell Dictionary Maintainer`-hakemistoon:
 
-![image](https://user-images.githubusercontent.com/24242044/218331189-a6c6c291-0422-435a-a95c-5007565e03c6.png)
+![image](https://user-images.githubusercontent.com/24242044/219865776-d724abeb-8965-434a-82de-f204127823a4.png)
 
-![image](https://user-images.githubusercontent.com/24242044/218331378-3426702b-932d-4469-b7fd-e8ef7b7a29d4.png)
 
 Oletuksena sovellukselle luodaan käynnistysvalikkoon **Hunspell Dictionary Maintainer**-kansio, johon tulee ohjelman käynnistys- ja poistolinkit:
 
-![image](https://user-images.githubusercontent.com/24242044/218331489-b0c03e9f-f180-42fa-9304-6b1d62510bf8.png)
+![image](https://user-images.githubusercontent.com/24242044/219865811-78ccbec2-550c-4836-8f77-4322fe67c72c.png)
+
+![image](https://user-images.githubusercontent.com/24242044/219866104-633a3f52-4920-452e-9c05-046f57ffdd11.png)
 
 # Työkalun käyttäminen
 Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta). Työkaluun kirjoitetaan sanat, joita sanakirjasta ei löydy. Massatyökaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
@@ -77,7 +78,7 @@ Työkalun kentissä ja painikkeissa on työkaluvihjeet, jotka tulevat näkyviin,
 
 ![image](https://user-images.githubusercontent.com/24242044/218334341-8b83df29-f152-472a-bda4-747cb7224eca.png)
 
-Dialogi-ikkunoiden oikeassa yläreunassa olevalla painikkeella pääsee ohjeiden lukutilaan. Kursori muuttuu kysymysmerkiksi, mikäli kenttään tai painikkeeseen on laadittu tarkempi ohje. Kysmysmerkkikursorilla klikkaamalla saa näkyviin tarkemman kuvauksen. 
+Dialogi-ikkunoiden oikeassa yläreunassa olevalla painikkeella pääsee ohjeidenlukutilaan. Kursori muuttuu kysymysmerkiksi, mikäli kenttään tai painikkeeseen on laadittu tarkempi ohje. Kysmysmerkkikursorilla klikkaamalla saa näkyviin tarkemman kuvauksen. 
 
 ![image](https://user-images.githubusercontent.com/24242044/218333714-b23b812b-9769-4f5f-8d78-a27a149cdbdb.png)
 
