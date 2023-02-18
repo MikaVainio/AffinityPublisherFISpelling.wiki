@@ -31,6 +31,8 @@ Sovelluksen asentaminen luo rekisteriin `HKEY_CURRENT_USER\SOFTWARE`-haaraan oma
 
 ![image](https://user-images.githubusercontent.com/24242044/219868829-5e758b0f-8b29-4a37-aaef-89f446df31ec.png)
 
+## Asennuksen poistaminen
+Asennus poisetetaan käynnistysvalikosta käsin valitsemalla `Uninstall` toiminito poistaa asennushakemiston, sanakirjahakemiston, käynnistysvalikon ohjelmaryhmän sekä rekisterimerkinnät. Jos asennusohjelma ei pysty poistamaan jotakin tiedostoa, koska se on käytössä, se poistetaa seuraavan koneen käynnistyksen yhteydessä.
 
 # Työkalun käyttäminen
 Sanastotyökalun ikkunan voi sijoittaa esim. Affinity Publisherin oikealle puolelle ja asettaa sen tarvittaessa pysymään kaikkien ikkunoiden päällä (mikäli näytönohjain tukee tätä ominaisuutta). Työkaluun kirjoitetaan sanat, joita sanakirjasta ei löydy. Massatyökaluilla voidaan tuoda kymmeniä tuhansia sanoja kerralla.
