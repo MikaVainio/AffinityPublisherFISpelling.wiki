@@ -6,6 +6,6 @@
 `fi_FI.aff` | General rules for constructing words
 `fi_FI.dic` | The spelling dictionary
 `hyph_fi_Fi.dic` | The hyphenation dictionary
-`dictionaryMainainer.exe` | GUI tool for maintaining the spelling dictionary
+`maintainGui.exe` | GUI tool for maintaining the spelling dictionary
 
 Source code can be found in the `source` folder. The UI has been created with Qt Designer.
