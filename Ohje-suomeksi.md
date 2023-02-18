@@ -5,7 +5,7 @@ Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVain
 
 Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemistona käytetään oletushakemistoa. Asennuksen voi tarvittaessa suorittaa järjestelmänvalvojana, jolloin sovellus voidaan sijoittaa myös järjestelmän suojaamiin hakemistoihin, kuten esim. `Program Files`-kansioon.
 
-Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
+Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla, jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
 
 ![image](https://user-images.githubusercontent.com/24242044/219865725-d4df9180-4f2e-4a7c-86e0-ed4e3c13a143.png)
 
