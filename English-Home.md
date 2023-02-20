@@ -28,5 +28,6 @@ For more information about tools used in this project see the following links:
 
 * [PyQt5](https://pypi.org/project/PyQt5/)
 * [QT Designer](https://doc.qt.io/qt-6/qtdesigner-manual.html)
+* [Qt-material](https://pypi.org/project/qt-material/)
 * [PyInstaller](https://pyinstaller.org/en/stable/)
 * [NSIS](https://sourceforge.net/projects/nsis/)
