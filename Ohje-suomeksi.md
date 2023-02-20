@@ -67,6 +67,11 @@ Asetukset-valikosta voi valita haluamansa teeman avaamalla Teema-valikon (1) Vai
 
 ![image](https://user-images.githubusercontent.com/24242044/211199903-7d16f242-e0d0-47d8-b690-2dcd72f96b92.png)
 
+Sovelluksen vakkioteemat ovat Oletus, Tumma ja Vaalea. Viimeeksi valittu teema tallennetaan automaattisesti sovelluksen asetuksiin.
+
+![Vakioteemat](https://user-images.githubusercontent.com/24242044/220050463-bd92d7af-285f-4c95-b499-a9b1fe1fbea6.png)
+
+
 Värien muokkaus tapahtuu painamalla Change Theme -ikkunan painikkeita, jotka avaavat värinvalintadialogin.
 
 ![image](https://user-images.githubusercontent.com/24242044/211200346-18392411-fda2-47a6-b428-9044e7c198c8.png)
