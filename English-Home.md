@@ -23,3 +23,10 @@
 Source code can be found on the Code page or Releases page as a [zipped folder](https://github.com/MikaVainio/AffinityPublisherFISpelling/archive/refs/tags/v.1.0.3.zip). The UI has been created with **Qt Designer**. Themes has been created with `qt_material` library. Theme files are needed to store the default theme `default_theme.xml` and a custom theme `my_theme.xml` made by the user.
 
 There is also `installer2.nsi` file for creating a **NSIS installer** for the application. For the installer you must build executables first by using **PyInstaller**. A spec file `maintainGui.spec` for PyInstaller can be downloaded from the Code page. Python dependencies can be found out using `requirements.txt` file.
+
+For more information about tools used in this project see the following links:
+
+* [PyQt5](https://pypi.org/project/PyQt5/)
+* [QT Designer](https://doc.qt.io/qt-6/qtdesigner-manual.html)
+* [PyInstaller](https://pyinstaller.org/en/stable/)
+* [NSIS](https://sourceforge.net/projects/nsis/)
