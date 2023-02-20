@@ -55,6 +55,10 @@ Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sana
 > :warning: Affinity Publisher lukee oikolukusanakirjan ainoastaan käynnistyessään. Sanakirjaan lisätyt sanat eivät päivity muokattavaan dokumenttiin ennen Publisherin uudelleenkäynnistystä. Publisherin omaan käyttäjän sanakirjaan lisätyt sanat sen sijaan ovat heti käytettävissä.
 
 ## Asetukset
+Asetukset-valikon avulla määritellään sanakirjatiedoston ominaisuudet sekä muutetaan sovelluksen ulkonäköä.
+
+### Sanakirja
+
 Ensimmäisellä käyttökerralla on määriteltävä työkalun asetukset. Avaa Asetukset-valikko (1) ja valitse Sanakirjatiedosto... -valinta (2).
 
 ![image](https://user-images.githubusercontent.com/24242044/211197977-6f1f2a6c-9a6d-4a54-a14a-ca4418049c76.png)
@@ -62,6 +66,8 @@ Ensimmäisellä käyttökerralla on määriteltävä työkalun asetukset. Avaa A
 Valitse avautuvasta dialogi-ikkunasta sanakirjatiedoston merkistökoodaus (1). Jos käytät GitHub-repositorion sanakirjaa, oletusarvo (iso-8859-1) on oikea valinta. Paina selaa painiketta (2) ja valitse sanakirja. Oletusasetus toimii niissä tietokoneissa, joissa ohjelmistot on asennettu C-levylle. Valitun tiedoston polku näkyy Sanakirjatiedosto-kentässä (3). Jos asetuksia on muutettu, paina tallennuspainiketta (4).
 
 ![image](https://user-images.githubusercontent.com/24242044/211198282-cf93f89e-aa66-4ebc-8d58-aac9bcac43fc.png)
+
+### Ulkoasu
 
 Asetukset-valikosta voi valita haluamansa teeman avaamalla Teema-valikon (1) Vaihtoehtoina on Tumma-, Vaalea- tai Oletus-teema, jonka värit vastaavat Affinity Publisherin tummaa teemaa. Alavalikosta (2) löytyy Muokkaa-työkalu, jonka avulla voi määrittää itse käyttöliittymän  värisävyt. Tekstien ja käyttöliittymäelementtien kokoa voi muuttaa Koko-dialogin avulla (3).
 
@@ -72,9 +78,13 @@ Sovelluksen vakkioteemat ovat Oletus, Tumma ja Vaalea. Viimeeksi valittu teema t
 ![Vakioteemat](https://user-images.githubusercontent.com/24242044/220050463-bd92d7af-285f-4c95-b499-a9b1fe1fbea6.png)
 
 
-Värien muokkaus tapahtuu painamalla Change Theme -ikkunan painikkeita, jotka avaavat värinvalintadialogin.
+Värien muokkaus tapahtuu painamalla Change Theme -ikkunan painikkeita, jotka avaavat värinvalintadialogin. Valitse muokattava väri painikkeiden avulla.
 
 ![image](https://user-images.githubusercontent.com/24242044/211200346-18392411-fda2-47a6-b428-9044e7c198c8.png)
+
+Painike avaa varsinaisen värinmuokkausdialogin, jota käyttämällä saadaan valittua uusi värisävy. Värin voi valita väripaleteista, värivalitsimen avulla tai kopioimalla kuvaruudulta haluttu väri Pick Screen Color -painikkeella. Valitun värin voi tallentaa mukautetuksi väriksi Add to Custom Colors -painikkeella. Värin voi myös määritellä HSL- tai RGB-asetuksien avulla. 
+
+![image](https://user-images.githubusercontent.com/24242044/220055204-46e22fae-c5c5-4303-b273-b40f0ee2cc63.png)
 
 Elementtien kokoa muutetaan suuremmaksi positiivisilla arvoilla ja pienennetään negatiivissa arvoilla yleensä 0 tai 1 ovat sopivia arvoja. Tallenna-painike tallentaa valinnan työkalun asetuksiin.
 
@@ -85,9 +95,13 @@ Sovelluksen avulla voi poistaa sanojen kaksoiskappaleet sanakirjasta, aakkostaa 
 
 ![image](https://user-images.githubusercontent.com/24242044/211200948-00a5c4d8-813a-44af-901a-ac71fdd99172.png)
 
+### Sanakirjan huolto
+
 Sanakirjan huoltotoiminto näyttää seuraavan ikkunan. Se sisältää sanalaskurin arvon, sanojen määrän sanakirjassa sekä sanojen määrän kaksoisarvojen poistamisen jälkeen. Jos laskurien arvot ovat samoja, sanakirja ei tarvitse huoltoa. Sanojen lisääminen työkalun käyttöliittymästä  käynnistää toiminnon automaattisesti. Huolto on syytä tehdä silloin, kun sanakirjaa on muokattu jollakin toisella työkalulla.
 
 ![image](https://user-images.githubusercontent.com/24242044/211201136-fc131043-0eee-4f08-baf1-56377c06ae15.png)
+
+### Sanojen tuonti Joukahaisesta
 
 Jos halutaan lisätä sanoja Joukahaisen sanakirjasta, se ladataan tietokoneelle ja määritellään sovellukseen kansio, josta xml-pohjainen sanakirja löytyy (kuvassa latauskansio) ja käynnistetään sanojen tuonti. Sovellus päivittää sanakirjan ja poistaa kaksoiskappaleet.
 
