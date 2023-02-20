@@ -8,7 +8,7 @@ Affinity Publisher käyttää **LibreOffice**-tekstinkäsittelyohjelman **hunspe
 `hyph_fi_Fi.dic` | Tavustussäännöt
 `maintainGui.exe` | Graafisella käyttöliittymällä varustettu ylläpitotyökalu
 
-`source`-hakemistosta löytyvät sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla.
+`source`-hakemistosta löytyvät sovelluksen lähdekoodit. Sovelluksen käyttöliittymä on toteutettu Qt:n työkaluilla. Tarkempaa tietoa lähdekoodista [englanninkielisellä Wiki-sivulla](https://github.com/MikaVainio/AffinityPublisherFISpelling/wiki/English-Home)
 
 ## Sanakirjatiedostoista
 Hunspell on rakenteellisesti huono ratkaisu suomen kielen sanojen käsittelyyn, mutta Affinity-sovellusten kanssa se on tällä hetkellä ainoa vaihtoehto. Mac-käyttäjät voivat tehdä oikeinkirjoituksen tarkistuksen käyttöjärjestelmän työkaluilla. Tavutusta varten tarvitaan kuitenkin `hyph_fi_FI.dic`-sanakirja myös Applen valmistamiin laitteisiin.
