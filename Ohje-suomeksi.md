@@ -44,6 +44,8 @@ Sovelluksen käyttäminen on varsin suoraviivaista: sanastoon lisättävät sana
 
 ![image](https://user-images.githubusercontent.com/24242044/211197818-ea423093-91b4-47be-a0f5-a1c8351d17f5.png)
 
+> :warning: Affinity Publisher lukee oikolukusanakirjan ainoastaan käynnistyessään. Sanakirjaan lisätyt sanat eivät päivity muokattavaan dokumenttiin ennen Publisherin uudelleenkäynnistystä. Publisherin omaan käyttäjän sanakirjaan lisätyt sanat sen sijaan ovat heti käytettävissä.
+
 ## Asetukset
 Ensimmäisellä käyttökerralla on määriteltävä työkalun asetukset. Avaa Asetukset-valikko (1) ja valitse Sanakirjatiedosto... -valinta (2).
 
