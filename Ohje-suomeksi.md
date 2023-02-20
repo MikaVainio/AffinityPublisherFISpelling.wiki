@@ -5,9 +5,15 @@ Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVain
 
 Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemistona käytetään oletushakemistoa. Asennuksen voi tarvittaessa suorittaa järjestelmänvalvojana, jolloin sovellus voidaan sijoittaa myös järjestelmän suojaamiin hakemistoihin, kuten esim. `Program Files`-kansioon.
 
-Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla, jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
+Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. 
+
+## Lisenssiehdot
+
+Ohjelma on toteutettu työkaluilla, jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
 
 ![image](https://user-images.githubusercontent.com/24242044/220041193-197464d8-305e-47d5-9ab2-6ad97f1d05aa.png)
+
+## Asennettavien komponenttien valinta
 
 Asennusohjelma mahdollistaa myös sanakirjojen asentamisen asennushakemiston `Dictionaries`-alihakemistoon, mistä ne voidaan joko siirtää tai kopioida Affinity Publisherin sanakirjakansioon (ks. [readme-tiedosto](https://github.com/MikaVainio/AffinityPublisherFISpelling/tree/v.1.0.3#installing-files))
 
@@ -20,12 +26,14 @@ Oletuksena työkalu ja sanakirjat asennetaan käyttäjän `AppData\Local\Hunspel
 
 ![image](https://user-images.githubusercontent.com/24242044/219865776-d724abeb-8965-434a-82de-f204127823a4.png)
 
-
+## Käynnitysvalikon toiminnot
 Oletuksena sovellukselle luodaan käynnistysvalikkoon **Hunspell Dictionary Maintainer**-kansio, johon tulee ohjelman käynnistys- ja poistolinkit:
 
 ![image](https://user-images.githubusercontent.com/24242044/219865811-78ccbec2-550c-4836-8f77-4322fe67c72c.png)
 
 ![image](https://user-images.githubusercontent.com/24242044/219866104-633a3f52-4920-452e-9c05-046f57ffdd11.png)
+
+## Muutokset rekisteriin
 
 Sovelluksen asentaminen luo rekisteriin `HKEY_CURRENT_USER\SOFTWARE`-haaraan oman hakemiston ja siihen merkinnät asennuksesta. Jos asennusohjelma käynnistetään uudelleen, se valitsee asennuskielen rekisterissä olevan vanhan asennuskielen mukaisesti.
 
