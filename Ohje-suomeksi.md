@@ -7,7 +7,7 @@ Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemisto
 
 Asennusohjelmassa voi valita joko suomen tai englannin asennuskieleksi ensimmäisen asennuksen aikana. Tämän jälkeen asennusohjelman kieli luetaan Windows:n rekisteristä kunnes ohjelma poistetaan kokonaisuudessaan. Ohjelma on toteutettu työkaluilla, jotka edellyttävät GNU GPL -lisensointia. Tämä tarkoittaa sitä, että sovellusta saa vapaasti muokata ja jakaa tämän lisenssin puitteissa. Asennuksen jatkaminen edellyttää lisenssin ehtojen hyväksymistä.
 
-![image](https://user-images.githubusercontent.com/24242044/219865725-d4df9180-4f2e-4a7c-86e0-ed4e3c13a143.png)
+![image](https://user-images.githubusercontent.com/24242044/220041193-197464d8-305e-47d5-9ab2-6ad97f1d05aa.png)
 
 Asennusohjelma mahdollistaa myös sanakirjojen asentamisen asennushakemiston `Dictionaries`-alihakemistoon, mistä ne voidaan joko siirtää tai kopioida Affinity Publisherin sanakirjakansioon (ks. [readme-tiedosto](https://github.com/MikaVainio/AffinityPublisherFISpelling/tree/v.1.0.3#installing-files))
 
