@@ -8,7 +8,7 @@
 `hyph_fi_Fi.dic` | The hyphenation dictionary
 `maintainGui.py` | The main module for the application
 `dialogs.py` | A module for various dialogs invoked by the main module
-`dictionaryMaintai.py` | A module for maintaining integrity of the dictionary and adding words from **Joukahainen** dictionary
+`dictionaryMaintain.py` | A module for maintaining integrity of the dictionary and adding words from **Joukahainen** dictionary
 `settings.json` | A file for storing application's settings
 `mainWindow.ui` | UI definitions for the main window
 `settingsDialog.ui` | UI definitions for the settings window
