@@ -1,7 +1,7 @@
 # Työkalun asentaminen
 Työkalu asennetaan käyttämällä asennusohjelmaa (https://github.com/MikaVainio/AffinityPublisherFISpelling/releases/tag/v.1.0.3).
 
-> :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInsaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
+> :warning: Työkalu on tehty Python-ohjelmointikielellä ja muutettu sovellukseksi **PyInstaller**-ohjelman avulla. Sovellus sisältää joukon Python-kirjastoja ja osa virustorjuntasovelluksista saattaa väittää ohjelman sisältävän haittaohjelman (troijalaisen). Sovelluksen tekijä on tarkistanut asennuspaketin F-Secure SAFE -ohjelman avulla, eikä haitallista ohjelmakoodia ole havaittu. 
 
 Asennuksen voi voi suorittaa tavallisen käyttäjänä, mikäli asennushakemistona käytetään oletushakemistoa. Asennuksen voi tarvittaessa suorittaa järjestelmänvalvojana, jolloin sovellus voidaan sijoittaa myös järjestelmän suojaamiin hakemistoihin, kuten esim. `Program Files`-kansioon.
 
